@@ -5,6 +5,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/BriefReady/',
     plugins: [
       react(),
       tailwindcss(),
