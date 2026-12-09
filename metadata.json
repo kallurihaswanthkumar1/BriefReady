@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn one pasted project request into an editable brief that admits what it doesn't know. 100% browser-based, rule-based extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
